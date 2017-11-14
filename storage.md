@@ -1,0 +1,1 @@
+Storage cells can store up to 2kim^3 incompressible matter and has space for 4m^3 gas storage.
