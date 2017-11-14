@@ -1,0 +1,1 @@
+A plot is a 1024 m^2 area of land that is 32m x 32m.
