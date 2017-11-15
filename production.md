@@ -1,1 +1,1 @@
-[Solar Array](Solar Array)
+[Solar Array](SolarArray)
